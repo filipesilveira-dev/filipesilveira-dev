@@ -27,7 +27,7 @@ Acredito no aprendizado contínuo e na construção de projetos como uma das mel
 
 <div align="center">
   
-![GitHub Stats](./profile/stats.svg)
+![Top Languages](./profile/top-langs.svg)
 ![GitHub Streak](https://streak-stats.demolab.com?user=filipesilveira-dev&theme=tokyonight&hide_border=true)
 
 </div>
