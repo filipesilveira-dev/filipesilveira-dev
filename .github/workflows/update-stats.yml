@@ -17,12 +17,12 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v6
 
-      - name: Generate GitHub Stats
+      - name: Generate Top Languages
         uses: stats-organization/github-readme-stats-action@v2
         with:
-          card: stats
-          options: username=filipesilveira-dev&show_icons=true&theme=tokyonight&hide_border=true
-          path: profile/stats.svg
+          card: top-langs
+          options: username=filipesilveira-dev&layout=compact&theme=tokyonight&hide_border=true
+          path: profile/top-langs.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Commit generated card
