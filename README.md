@@ -10,18 +10,8 @@ Tenho trabalhado principalmente com o ecossistema JavaScript e TypeScript, espec
 
 Acredito no aprendizado contínuo e na construção de projetos como uma das melhores formas de transformar conhecimento em experiência prática.
 
----
-
-
-### 📊 GitHub Stats
-
-<div align="center">
-
-![GitHub Streak](https://streak-stats.demolab.com?user=filipesilveira-dev&theme=tokyonight&hide_border=true)
-
-</div>
-
-
+  [![Portfolio Front-end](https://img.shields.io/badge/Portfolio%20Front--end-09B8A9)](https://portfolio-next-theta-green.vercel.app/)
+  
 ---
 
 ### 📚 Atualmente estudando
@@ -32,8 +22,17 @@ Acredito no aprendizado contínuo e na construção de projetos como uma das mel
 - Boas práticas de desenvolvimento e organização de código.
 
 ---
-<div align="center"> 
-  [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/filipe-silveira-511889351/)
-  [![Portfolio Front-end](https://img.shields.io/badge/Portfolio%20Front-end-09B8A9)](https://portfolio-next-theta-green.vercel.app/)
+
+### 📊 GitHub Stats
+
+<div align="center">
+
+![GitHub Streak](https://streak-stats.demolab.com?user=filipesilveira-dev&theme=tokyonight&hide_border=true)
+
 </div>
+
+---
+  [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/filipe-silveira-511889351/)
+
+
 
