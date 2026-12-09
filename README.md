@@ -32,7 +32,8 @@ Acredito no aprendizado contínuo e na construção de projetos como uma das mel
 - Boas práticas de desenvolvimento e organização de código.
 
 ---
+<div align="center"> 
+  [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/filipe-silveira-511889351/)
+  [![Portfolio Front-end](https://img.shields.io/badge/Portfolio%20Front-end-09B8A9)](https://portfolio-next-theta-green.vercel.app/)
+</div>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/filipe-silveira-511889351/)
-
-[![Portfolio Front-end](https://img.shields.io/badge/Portfolio-Front-end-brightgreen?style=for-the-badge)](https://portfolio-next-theta-green.vercel.app/)
