@@ -33,5 +33,5 @@ Acredito no aprendizado contínuo e na construção de projetos como uma das mel
 
 ---
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)]https://www.linkedin.com/in/filipe-silveira-511889351/
-[![Portfolio Front-end](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)]https://portfolio-next-theta-green.vercel.app/
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/filipe-silveira-511889351/)
+[![Portfolio Front-end](https://img.shields.io/badge/Portfolio-Front-end)](https://portfolio-next-theta-green.vercel.app/)
