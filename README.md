@@ -1,4 +1,4 @@
-# Olá! Eu sou Filipe P. Silveira 👋
+# Olá! Eu sou Filipe 👋
 
 ### Desenvolvedor Front-end | Estudante de Análise e Desenvolvimento de Sistemas
 
